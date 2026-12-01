@@ -1,0 +1,55 @@
+{
+  "cuenta": "@tu_usuario",
+  "fecha_alta": "2026-12-01",
+  "cadencia_revision": "quincenal",
+  "perfil": {
+    "que_ofrece": "Describe en una frase qué vendes o qué objetivo persigues",
+    "publico_objetivo": "Quién compra o consume tu contenido",
+    "idioma": "es",
+    "tono": "cercano, claro y directo",
+    "restricciones_marca": [
+      "No inventar promociones ni disponibilidad",
+      "Indicar fechas/condiciones si se muestra precio"
+    ]
+  },
+  "recursos": {
+    "horas_semanales_disponibles": 2.0,
+    "presupuesto_semanal_eur": 0.0,
+    "smart_defaults_horas_por_formato": {
+      "carrusel": 0.5,
+      "video_a_camara": 0.75,
+      "tutorial_editado": 2.0,
+      "optimizar_ficha_o_bio": 0.4,
+      "responder_comentarios": 0.25
+    }
+  },
+  "objetivos": {
+    "principal": "clics_cualificados_por_1k_vistas",
+    "secundario": "comentarios_con_intencion_de_compra_por_1k_vistas",
+    "ultimo_paso_verificable": "clic_en_enlace_utm",
+    "historial_cambios": [
+      {
+        "fecha": "2026-12-01",
+        "principal": "clics_cualificados_por_1k_vistas",
+        "motivo": "Configuración inicial"
+      }
+    ]
+  },
+  "etiquetas_personalizadas": [
+    "formato",
+    "tema",
+    "serie",
+    "distribucion_organica_o_pagada"
+  ],
+  "memoria_activa": {
+    "max_reglas_vigentes": 10,
+    "max_ciclos_activos": 3,
+    "reglas_vigentes": [],
+    "pruebas_abiertas": [],
+    "ultimos_ciclos": []
+  },
+  "archivo_historico": {
+    "decisiones_cerradas": [],
+    "hipotesis_fallidas_o_inconclusas": []
+  }
+}

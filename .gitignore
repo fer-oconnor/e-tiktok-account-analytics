@@ -1,20 +1,15 @@
 .venv/
 __pycache__/
-*.py[cod]
-.pytest_cache/
-.DS_Store
-
-# Nunca publicar exportaciones reales ni resultados generados.
-data/input/*
-!data/input/.gitkeep
-output/*
-!output/.gitkeep
-examples/sample_clockworks.json
-
-# Credenciales y claves privadas: nunca incluirlas en Git.
+*.pyc
+datos/*.csv
+datos/*.json
+datos/resumen_metricas.md
+!datos/.gitkeep
 .env
 .env.*
+ficha_cuenta.json
+!templates/ficha_cuenta.json
+datos/*
+!datos/.gitkeep
 *.pem
 *.key
-*.p12
-*.pfx

@@ -1,0 +1,5 @@
+cuenta,id,fecha,fecha_captura,formato,vistas,comentarios,compartidos,clics,horas
+demo,101,2026-03-01,2026-03-08,Carrusel,1000,2,2,5,1
+demo,102,2026-03-03,2026-03-10,Carrusel,1000,3,2,8,2
+demo,103,2026-03-05,2026-03-12,Carrusel,1200,3,3,6,1
+demo,104,2026-03-07,2026-03-14,Carrusel,300,9,4,9,0.5
