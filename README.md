@@ -2,6 +2,10 @@
 
 Skill de Python para revisar los resultados de una cuenta, elegir una acción y comprobar en la siguiente entrega si ha compensado. El cálculo local funciona con Python 3.10+ y su biblioteca estándar. Incluye exportaciones de TikTok Studio, extractor opcional para perfiles públicos y entrega local o por correo.
 
+## Analizador original de TikTok
+
+[TikTok Account Analytics](https://github.com/fer-oconnor/e-tiktok-account-analytics/tree/legacy-analytics) genera un informe HTML y tablas para Power BI a partir de archivos JSON o CSV de Apify. Su código y sus instrucciones están disponibles en la etiqueta `legacy-analytics`.
+
 ## Probar sin cuenta ni credenciales
 
 Desde la carpeta del proyecto:
